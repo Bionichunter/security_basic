@@ -50,3 +50,22 @@ AWS CLI basics, S3 bucket enumeration tools (e.g., `s3scanner`, `lazys3`)
 
 **17. Cryptography**  
 OpenSSL, hashing/decoding tools, steganography (steghide, binwalk, exiftool)
+
+
+
+- _Nmap_
+- _Hydra_
+- _Sqlmap_
+- _John_
+- _Hashcat_
+- _Metasploit_
+- _Wireshark_
+- _Steghide_
+- _OpenStego_
+- _Snow_
+- _Searchsploit_
+- _Aircrack-ng_
+- _Veracrypt_
+- _Hashcalc_
+- _OWASP ZAP_
+- _OpenVas_
