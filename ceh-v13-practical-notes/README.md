@@ -3,13 +3,14 @@ Instead of default wordlists, use the **custom wordlists** provided in the exam.
 • 🔐 Perform brute-force attacks with tools like **Hydra** or **Medusa**.
 • 📱 Since the exam includes a mobile security module, practice working on **Android systems**.
 
+Passing score is 70%, i.e. 15 correct out of 20.
 
 **Cryptography and Steganography:**
 
 • 🖼️ Do not skip these modules; learn to use the relevant tools effectively.
 
 
-• ✏️ Submit your answers in the specified format (e.g., **AAaaNN**) and ensure accuracy.
+• ✏️ Submit your answers in the specified format (e.g., **AAaaNN**) and ensure accuracy. your answer needs exactly 2 capitals, 2 lowercase, 2 numbers — count characters before submitting.
 
 • 📒 Keep a record of your scan results, usernames, and passwords you find. This information may be useful for subsequent tasks.
 
@@ -51,3 +52,4 @@ You can track the correct and incorrect answers you provide in real time, so you
 
 • 🖼️ Steganography and cryptography
 ```
+
